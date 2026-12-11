@@ -1,0 +1,20 @@
+# ==============================================================================
+# HƯỚNG DẪN CHỈNH SỬA NỘI DUNG THIỆP TRUNG THU
+# Bạn chỉ cần thay đổi nội dung bên dưới mỗi mục, sau đó bấm Lưu (Ctrl + S)!
+# Sau khi chỉnh sửa xong, nhấp đúp vào file "DONG-BO-LEN-GITHUB.bat" để đẩy lên mạng.
+# ==============================================================================
+
+[TEN_NGUOI_YEU]
+Thu Huyền
+
+[LOI_CHUC_MO_DAU]
+Chúc mừng sinh nhật! Chúc tuổi mới thật nhiều sức khỏe, lúc nào cũng vui vẻ, xinh xắn và gặp nhiều may mắn nhé! 🎂✨ Cảm ơn vì đã là một người bạn cực kỳ tuyệt vời và luôn mang lại năng lượng tích cực. Sang tuổi mới cứ hết mình với những dự định sắp tới và ngày càng thành công hơn nha! 🎉🙌
+
+[LOI_NHAN_DEN_TROI]
+Tuổi mới tiền vào như nước, công việc thuận lợi, làm đâu thắng đó 💸
+Lúc nào cũng giữ vững năng lượng tích cực và nụ cười tươi nhé 😊
+Ăn ngon, ngủ kỹ, bớt lo âu và luôn bình an trong mọi chặng đường ✨
+Sớm đạt được tất cả những mục tiêu lớn nhỏ đã đặt ra trong năm nay 🎯
+Chúc ngày sinh nhật thật trọn vẹn và có nhiều kỷ niệm vui vẻ bên bạn bè 🥳
+Hẹn sớm có dịp tụ tập ăn mừng tuổi mới hoành tráng nhé! 🍻
+
