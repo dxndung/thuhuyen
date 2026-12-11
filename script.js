@@ -10,7 +10,7 @@
 // ==========================================
 const CONFIG = {
   // Tên hiển thị người yêu
-  recipientName: "Chúc mừng sinh nhật",
+  recipientName: "Thu Huyền",
 
   // Lời chúc mở đầu (hỗ trợ xuống dòng bằng \n)
   openingGreeting: "Happy birthday em nhé! 🌕✨\n\nTuổi mới chúc em lúc nào cũng rạng rỡ, công việc thuận lợi và gặp thật nhiều may mắn. 🎉 💖🏮",
