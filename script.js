@@ -1,7 +1,7 @@
 /**
  * ============================================================================
- * TRANG WEB CHÚC MỪNG TRUNG THU NGƯỜI YÊU (MOBILE FIRST)
- * Kịch bản chuyển động liên tục: Lời chúc -> Chuỗi ảnh kỷ niệm -> Vòng lặp vô tận
+ * THIỆP CHÚC MỪNG SINH NHẬT (MOBILE FIRST)
+ * Kịch bản: Lời chúc -> Ảnh sinh nhật -> Vòng lặp vô tận
  * ============================================================================
  */
 
@@ -9,38 +9,38 @@
 // 1. CẤU HÌNH TÙY BIẾN DỄ DÀNG (CONFIG)
 // ==========================================
 const CONFIG = {
-  // Tên hiển thị người yêu
+  // Tên người nhận
   recipientName: "Thu Huyền",
 
   // Lời chúc mở đầu (hỗ trợ xuống dòng bằng \n)
-  openingGreeting: "Happy birthday em nhé! 🌕✨\n\nTuổi mới chúc em lúc nào cũng rạng rỡ, công việc thuận lợi và gặp thật nhiều may mắn. 🎉 💖🏮",
+  openingGreeting: "Chúc mừng sinh nhật Thu Huyền! 🎂🎉\n\nChúc bạn tuổi mới thật nhiều niềm vui, sức khỏe và thành công. Mong hôm nay sẽ ngập tràn tiếng cười cùng bạn bè! 🥳",
 
   // Danh sách ảnh kỷ niệm & lời nhắn tương ứng (chạy liên tục thành vòng lặp)
   photos: [
     {
       url: "images/sample1.jpg",
-      caption: "Vầng trăng đêm nay đẹp... nhưng không bằng nụ cười của em 🌙",
-      date: "Đêm Rằm Tháng 8"
+      caption: "Chúc bạn tuổi mới luôn vui vẻ và rạng rỡ 🎂",
+      date: "Chúc mừng sinh nhật"
     },
     {
       url: "images/sample2.jpg",
-      caption: "Nguyện ước dưới ánh đèn lồng: Luôn có em bên đời 🏮✨",
-      date: "Hội An Hoài Niệm"
+      caption: "Mong mọi điều ước tuổi mới của bạn đều thành hiện thực ✨",
+      date: "Chúc mừng sinh nhật"
     },
     {
       url: "images/sample3.jpg",
-      caption: "Mỗi khoảnh khắc bên em đều là kỷ niệm vô giá 💖",
-      date: "Mùa Trăng Yêu Thương"
+      caption: "Chúc bạn luôn lan tỏa thật nhiều niềm vui 🎉",
+      date: "Chúc mừng sinh nhật"
     },
     {
       url: "images/sample4.jpg",
-      caption: "Yêu em nhiều hơn cả ngàn vì sao trên bầu trời đêm ✨🥰",
-      date: "Forever With You"
+      caption: "Chúc bạn thật nhiều sức khỏe, may mắn và thành công 🥳",
+      date: "Chúc mừng sinh nhật"
     }
   ],
 
-  // Đường dẫn nhạc nền lãng mạn mặc định
-  musicUrl: "audio/mid-autumn-love.mp3",
+  // Nhạc chúc mừng sinh nhật
+  musicUrl: "audio/Khúc%20Hát%20Mừng%20Sinh%20Nhật.mp3",
 
   // Thời gian hiển thị mỗi bức ảnh (mili-giây)
   photoDuration: 4500,
@@ -87,8 +87,9 @@ function parseNoidungTxt(text) {
     }
   }
 
-  if (sections['TEN_NGUOI_YEU'] && sections['TEN_NGUOI_YEU'].length > 0) {
-    const name = sections['TEN_NGUOI_YEU'].join(' ').trim();
+  const nameSection = sections['TEN_NGUOI_NHAN'] || sections['TEN_NGUOI_YEU'];
+  if (nameSection && nameSection.length > 0) {
+    const name = nameSection.join(' ').trim();
     if (name) CONFIG.recipientName = name;
   }
 
@@ -97,8 +98,9 @@ function parseNoidungTxt(text) {
     if (greeting) CONFIG.openingGreeting = greeting;
   }
 
-  if (sections['LOI_NHAN_DEN_TROI'] && sections['LOI_NHAN_DEN_TROI'].length > 0) {
-    savedTxtCaptions = sections['LOI_NHAN_DEN_TROI'].map(c => c.trim()).filter(Boolean);
+  const captionSection = sections['LOI_NHAN_SINH_NHAT'] || sections['LOI_NHAN_DEN_TROI'];
+  if (captionSection && captionSection.length > 0) {
+    savedTxtCaptions = captionSection.map(c => c.trim()).filter(Boolean);
     if (savedTxtCaptions.length > 0) {
       savedTxtCaptions.forEach((cap, idx) => {
         if (CONFIG.photos[idx]) {
@@ -111,12 +113,12 @@ function parseNoidungTxt(text) {
 
 async function detectPhotosInAnhFolder() {
   const defaultCaptions = [
-    "Vầng trăng đêm nay đẹp... nhưng không bằng nụ cười của em 🌙",
-    "Nguyện ước dưới ánh đèn lồng: Luôn có em bên đời 🏮✨",
-    "Mỗi khoảnh khắc bên em đều là kỷ niệm vô giá 💖",
-    "Yêu em nhiều hơn cả ngàn vì sao trên bầu trời đêm ✨🥰",
-    "Bên em mỗi ngày đều là một mùa trăng hạnh phúc 🌕",
-    "Hẹn ước cùng em đi qua thật nhiều mùa Trung Thu nữa nhé! ❤️"
+    "Chúc bạn tuổi mới luôn vui vẻ và rạng rỡ 🎂",
+    "Tuổi mới thêm nhiều niềm vui, may mắn và thành công ✨",
+    "Mong mọi điều bạn ước đều sớm trở thành hiện thực 🎁",
+    "Chúc bạn thật nhiều sức khỏe và bình an 🥳",
+    "Sinh nhật vui vẻ, luôn giữ nụ cười tươi nhé! 🎉",
+    "Chúc chúng ta có thêm nhiều kỷ niệm vui cùng nhau 😊"
   ];
   const activeCaptions = savedTxtCaptions.length > 0 ? savedTxtCaptions : defaultCaptions;
 
@@ -151,7 +153,7 @@ async function detectPhotosInAnhFolder() {
       return {
         url: item.url,
         caption: caption,
-        date: "Đêm Rằm Tháng 8"
+        date: "Chúc mừng sinh nhật"
       };
     });
   }
@@ -226,9 +228,9 @@ function initSkyCanvas() {
 
       ctx.beginPath();
       ctx.arc(f.x, f.y, f.radius, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(255, 215, 0, ${f.alpha})`;
+      ctx.fillStyle = `rgba(255, 225, 107, ${f.alpha})`;
       ctx.shadowBlur = 10;
-      ctx.shadowColor = '#ffd700';
+      ctx.shadowColor = '#ffe16b';
       ctx.fill();
     });
 
@@ -239,20 +241,20 @@ function initSkyCanvas() {
 }
 
 // ==========================================
-// 3. THẢ ĐÈN LỒNG HỘI AN LƠ LỬNG
+// 3. Thả bóng bay trang trí
 // ==========================================
-function initLanterns() {
-  const container = document.getElementById('lanterns-container');
+function initBalloons() {
+  const container = document.getElementById('balloons-container');
   if (!container) return;
 
-  const maxLanterns = 14;
-  let activeLanterns = 0;
+  const maxBalloons = 14;
+  let activeBalloons = 0;
 
-  function spawnLantern() {
-    if (activeLanterns >= maxLanterns) return;
+  function spawnBalloon() {
+    if (activeBalloons >= maxBalloons) return;
 
-    const lantern = document.createElement('div');
-    lantern.className = 'lantern';
+    const balloon = document.createElement('div');
+    balloon.className = 'balloon';
 
     // Kích thước & thời gian ngẫu nhiên
     const scale = (Math.random() * 0.5 + 0.65).toFixed(2);
@@ -260,37 +262,35 @@ function initLanterns() {
     const leftPercent = Math.random() * 92 + 4; // 4% - 96%
     const driftX = (Math.random() * 60 - 30).toFixed(0); // Lắc lư ngang
 
-    lantern.style.setProperty('--scale', scale);
-    lantern.style.setProperty('--drift-x', `${driftX}px`);
-    lantern.style.left = `${leftPercent}%`;
-    lantern.style.animationDuration = `${duration}s`;
+    balloon.style.setProperty('--scale', scale);
+    balloon.style.setProperty('--drift-x', `${driftX}px`);
+    balloon.style.left = `${leftPercent}%`;
+    balloon.style.animationDuration = `${duration}s`;
 
-    lantern.innerHTML = `
-      <div class="lantern-body">
-        <div class="lantern-rib"></div>
-        <div class="lantern-tassel"></div>
-      </div>
+    balloon.innerHTML = `
+      <div class="balloon-body"></div>
+      <div class="balloon-string"></div>
     `;
 
-    container.appendChild(lantern);
-    activeLanterns++;
+    container.appendChild(balloon);
+    activeBalloons++;
 
     // Dọn dẹp DOM khi bay hết màn hình bằng animationend
-    const cleanLantern = () => {
-      lantern.remove();
-      activeLanterns--;
+    const cleanBalloon = () => {
+      balloon.remove();
+      activeBalloons--;
     };
-    lantern.addEventListener('animationend', cleanLantern, { once: true });
-    setTimeout(cleanLantern, (parseFloat(duration) + 1) * 1000); // dự phòng
+    balloon.addEventListener('animationend', cleanBalloon, { once: true });
+    setTimeout(cleanBalloon, (parseFloat(duration) + 1) * 1000);
   }
 
   // Tạo ban đầu
   for (let i = 0; i < 6; i++) {
-    setTimeout(spawnLantern, i * 1500);
+    setTimeout(spawnBalloon, i * 1500);
   }
 
   // Định kỳ thả tiếp liên tục
-  setInterval(spawnLantern, 2200);
+  setInterval(spawnBalloon, 2200);
 }
 
 // ==========================================
@@ -388,14 +388,14 @@ function playTypewriterGreeting(onComplete) {
 }
 
 // ==========================================
-// 5. CHUỖI ĐÈN TRỜI KỶ NIỆM VỚI HỆ THỐNG PHÂN LÀN CHỐNG ĐÈ LẤN (STAGE 2)
+// 5. Chuỗi ảnh sinh nhật bay lên (Stage 2)
 // ==========================================
 let floatingPhotoTimer = null;
 let photoStreamIndex = 0;
 let activeFloatingPhotos = 0;
 let isAnimating = false;
 
-// Giới hạn số lượng đèn bay đồng thời để bầu trời thoáng đãng, thơ mộng (không có khoảng trống)
+// Giới hạn số ảnh bay đồng thời để giữ màn hình thoáng
 const MAX_CONCURRENT_FLOATING_PHOTOS = 6;
 
 // Hệ thống 2 luồng bay rộng Trái - Phải độc lập so le chống đè lấn
@@ -440,7 +440,7 @@ function startFloatingPhotos() {
   // Cài đặt sự kiện đóng modal ảnh khi chạm
   setupPhotoModal();
 
-  // Thả các đèn ban đầu so le mượt mà để bầu trời lập tức có đèn lượn bay (không có khoảng trống)
+  // Thả ảnh so le để chuyển cảnh liền mạch
   setTimeout(spawnFloatingPhoto, 300);
   setTimeout(spawnFloatingPhoto, 1600);
   setTimeout(spawnFloatingPhoto, 3000);
@@ -475,7 +475,7 @@ function spawnFloatingPhoto() {
   const photoData = CONFIG.photos[photoStreamIndex % total];
   photoStreamIndex++;
 
-  // Chọn làn bay theo thứ tự xoay vòng (Trái -> Phải) để không bao giờ đè lên nhau
+  // Chọn làn bay luân phiên trái/phải để các ảnh không chồng lên nhau
   const lane = LANES[currentLaneIndex % LANES.length];
   currentLaneIndex++;
   const leftPercent = (Math.random() * (lane.maxLeft - lane.minLeft) + lane.minLeft).toFixed(1);
@@ -488,8 +488,8 @@ function spawnFloatingPhoto() {
   else if (rand > 0.75) depth = DEPTH_LEVELS[2]; // gần
 
   const card = document.createElement('div');
-  // Áp dụng template đèn trời sky-lantern kèm touch-target mở rộng vùng chạm
-  card.className = `floating-photo sky-lantern touch-target ${depth.className}`;
+  // Dùng khung ảnh trang trí sinh nhật với vùng chạm mở rộng
+  card.className = `floating-photo birthday-photo-card touch-target ${depth.className}`;
 
   // Tính toán thời gian bay, độ lệch ngang nhẹ và góc nghiêng thẳng tự nhiên (-2deg đến +2deg)
   const [minDur, maxDur] = depth.durationRange;
@@ -511,9 +511,6 @@ function spawnFloatingPhoto() {
       <p class="floating-photo-caption">${photoData.caption}</p>
       <span class="floating-photo-date">${photoData.date}</span>
     </div>
-    <div class="lantern-rim"></div>
-    <div class="lantern-flame"></div>
-    <div class="floating-photo-tassel"></div>
   `;
 
   // Xử lý fallback ảnh lỗi an toàn
@@ -695,13 +692,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   // 2. Vẽ nền sao và đom đóm
   initSkyCanvas();
 
-  // 3. Thả đèn lồng Hội An
-  initLanterns();
+  // 3. Khởi tạo hiệu ứng đèn lồng trang trí
+  initBalloons();
 
   // 4. Tự động bật nhạc
   setupAudioAutoplay();
 
-  // 5. Bắt đầu gõ lời chúc -> sau đó tự động chuyển sang thả đèn trời kỷ niệm
+  // 5. Gõ lời chúc rồi chuyển sang trình chiếu ảnh sinh nhật
   playTypewriterGreeting(() => {
     startPhotoShowcase();
   });

@@ -1,19 +1,19 @@
-# 🌕 Banhtrungthu - Thiệp Chúc Trung Thu Tặng Người Yêu (Mobile-First) 🏮
+# 🎂 Banhtrungthu - Thiệp Chúc Mừng Sinh Nhật (Mobile-First) 🎉
 
-Một trang web chúc Tết Trung Thu lung linh và lãng mạn dành riêng cho người yêu, tối ưu 100% cho màn hình điện thoại (dọc 9:16) với hiệu ứng đèn trời kỷ niệm bay lên theo chiều sâu xa - gần và nhạc nền du dương.
+Một trang web chúc mừng sinh nhật vui tươi dành tặng bạn bè và người thân, tối ưu cho điện thoại với lời chúc gõ chữ, bóng bay và ảnh kỷ niệm.
 
-Bất kỳ ai cũng có thể dễ dàng tạo ra một trang web riêng mang tên mình và người yêu để gửi tặng, chỉ mất **3 phút** mà **không cần biết lập trình**!
+Bất kỳ ai cũng có thể dễ dàng tạo một trang web sinh nhật riêng để gửi tặng bạn bè hoặc người thân, chỉ mất **3 phút** mà **không cần biết lập trình**!
 
 ---
 
 ## ✨ Điểm Nổi Bật
 
-- 🌕 **Không gian trăng rằm ấm áp**: Vầng trăng phát sáng, bầu trời ngàn sao lung linh và đom đóm vàng lượn quanh (Canvas 60fps mượt mà).
-- ✍️ **Lời chúc gõ chữ tự động (Typewriter)**: Tên người yêu và lời chúc tình cảm xuất hiện từng ký tự sâu lắng.
-- 🏮 **Đèn Trời Kỷ Niệm (Sky Lantern)**: Các bức ảnh kỷ niệm bay lên như những chiếc đèn trời lung linh với ánh nến nhấp nháy, vành tre và dây tua rua đỏ may mắn.
-- 🌌 **Độ sâu 3 tầng xa - gần**: Đèn bay thẳng đứng tự nhiên, chia 2 luồng Trái - Phải so le, không bao giờ bị đè lấn lên nhau.
-- 🔍 **Xem ảnh phóng to (Lightbox)**: Chạm nhẹ vào bất kỳ chiếc đèn trời nào để mở xem ảnh rõ nét kèm lời nhắn gửi.
-- 🎵 **Tự động phát nhạc (Smart Autoplay)**: Tự động kích hoạt giai điệu Trung Thu ngọt ngào kèm nút đĩa xoay bật/tắt tiện lợi.
+- 🎂 **Không gian tiệc sinh nhật**: Bánh kem trang trí, bóng bay nhiều màu và nền tiệc rực rỡ.
+- ✍️ **Lời chúc gõ chữ tự động (Typewriter)**: Tên người nhận và lời chúc sinh nhật xuất hiện từng ký tự.
+- 🎈 **Ảnh kỷ niệm bay lên**: Các bức ảnh trôi giữa những quả bóng bay và có thể chạm để xem.
+- 🎉 **Chuyển động nhiều lớp**: Ảnh bay theo hai luồng và ba tầng xa - gần.
+- 🔍 **Xem ảnh phóng to (Lightbox)**: Chạm vào ảnh để xem rõ hơn cùng lời nhắn gửi.
+- 🎵 **Tự động phát nhạc (Smart Autoplay)**: Tự động thử phát nhạc nền kèm nút bật/tắt tiện lợi.
 - ⚡ **Tùy chỉnh siêu đơn giản**: Chỉ cần sửa file text `noidung.txt` và chép ảnh vào thư mục `anh/`.
 
 ---
@@ -30,7 +30,7 @@ Bất kỳ ai cũng có thể dễ dàng tạo ra một trang web riêng mang t�
 
 #### Bước 2: Tải mã nguồn về máy & thay đổi nội dung
 1. Tải toàn bộ mã nguồn dự án này về máy tính (bấm nút **Code** -> **Download ZIP** rồi giải nén).
-2. **Sửa lời chúc**: Mở file `noidung.txt` và nhập tên người yêu cùng lời chúc của bạn -> Bấm `Ctrl + S` để lưu.
+2. **Sửa lời chúc**: Mở file `noidung.txt` và nhập tên người nhận cùng lời chúc sinh nhật -> Bấm `Ctrl + S` để lưu.
 3. **Thêm ảnh**: Mở thư mục `anh/` và chép những bức ảnh kỷ niệm của hai bạn vào đó (chấp nhận mọi định dạng `.jpg`, `.png`, `.webp`...).
 
 #### Bước 3: Đẩy lên GitHub tự động
@@ -50,7 +50,7 @@ Bất kỳ ai cũng có thể dễ dàng tạo ra một trang web riêng mang t�
 
 ---
 
-## 🌐 Kích Hoạt GitHub Pages (Để Có Link Gửi Người Yêu)
+## 🌐 Kích Hoạt GitHub Pages (Để Chia Sẻ Thiệp Sinh Nhật)
 
 Sau khi mã nguồn đã được tải lên kho GitHub của bạn:
 
@@ -63,7 +63,7 @@ Sau khi mã nguồn đã được tải lên kho GitHub của bạn:
    ```text
    👉 https://<tai-khoan-cua-ban>.github.io/<ten-kho>/
    ```
-4. Gửi đường link này cho người yêu của bạn mở trên điện thoại và tận hưởng bất ngờ! 💖
+4. Gửi đường link này cho bạn bè hoặc người thân mở trên điện thoại để nhận lời chúc!
 
 ---
 
@@ -71,19 +71,19 @@ Sau khi mã nguồn đã được tải lên kho GitHub của bạn:
 
 ```text
 Banhtrungthu/
-├── noidung.txt              # NƠI SỬA LỜI CHÚC (Tên người yêu, thư chúc, lời nhắn đèn trời)
+├── noidung.txt              # NƠI SỬA LỜI CHÚC (Tên người nhận, lời chúc và chú thích ảnh)
 ├── anh/                     # NƠI THẢ ẢNH KỶ NIỆM (Tự động nạp toàn bộ ảnh trong thư mục này)
 ├── github_repo.txt          # NƠI ĐIỀN LINK GITHUB REPOSITORY CỦA BẠN (SSH hoặc HTTPS)
 ├── DONG-BO-LEN-GITHUB.bat   # 1-CLICK TỰ ĐỘNG ĐẨY LÊN GITHUB CỦA BẠN
-├── audio/                   # Nhạc nền Trung Thu lãng mạn
+├── audio/                   # Nhạc nền sinh nhật
 ├── index.html               # Cấu trúc giao diện chuẩn Mobile Viewport
-├── style.css                # Hiệu ứng đèn trời, trăng rằm và hoạt họa CSS
-└── script.js                # Logic kịch bản gõ chữ, thả đèn lồng & phát nhạc
+├── style.css                # Giao diện tiệc sinh nhật, bóng bay và hoạt họa CSS
+└── script.js                # Logic gõ chữ, ảnh bay và phát nhạc
 ```
 
 ---
 
 ## 💡 Mẹo Nhỏ
-- Bạn có thể thay đổi bài hát bằng cách chép file nhạc của bạn vào thư mục `audio/mid-autumn-love.mp3`.
-- Khi người yêu mở web trên điện thoại, chạm vào màn hình bất kỳ đâu để bài hát tự động phát ngân vang.
-- Chạm vào từng chiếc đèn trời đang bay để xem bức ảnh phóng to rõ nét nhất!
+- Nhạc chúc mừng sinh nhật hiện dùng file `audio/Khúc Hát Mừng Sinh Nhật.mp3`.
+- Khi người nhận mở web trên điện thoại, chạm vào màn hình nếu trình duyệt chưa tự phát nhạc.
+- Chạm vào từng ảnh đang bay để xem ảnh phóng to!

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>Chúc Mừng Trung Thu Em Yêu 🌕🏮</title>
+  <title>Chúc Mừng Sinh Nhật Thu Huyền 🎂🎉</title>
   
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
@@ -12,12 +12,12 @@
   <!-- Preconnect to Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   
   <!-- Stylesheet (thêm ?v=4 để ép trình duyệt tải mới, không dùng cache cũ) -->
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   
-  <!-- Critical Layout & Touch Styles (Đảm bảo chữ, sao và đèn trời chạm mở 100% không bị cache cũ) -->
+  <!-- Critical layout and touch styles -->
   <style>
     .greeting-content { display: block !important; text-align: center !important; }
     .greeting-text-flow { display: inline !important; text-align: center !important; white-space: pre-wrap !important; word-break: break-word !important; }
@@ -28,18 +28,12 @@
   </style>
 </head>
 <body>
-  <!-- Ambient Night Sky Canvas -->
+  <!-- Party night-sky canvas -->
   <canvas id="sky-canvas"></canvas>
 
-  <!-- Glowing Full Moon -->
-  <div id="moon" class="moon-glow" aria-label="Vầng trăng rằm">
-    <div class="moon-crater c1"></div>
-    <div class="moon-crater c2"></div>
-    <div class="moon-crater c3"></div>
-  </div>
+  <div id="birthday-cake" aria-label="Bánh sinh nhật trang trí">🎂</div>
 
-  <!-- Floating Lanterns Container -->
-  <div id="lanterns-container" aria-hidden="true"></div>
+  <div id="balloons-container" aria-hidden="true"></div>
 
   <!-- Floating Clouds & Atmosphere -->
   <div class="cloud-layer" aria-hidden="true"></div>
@@ -53,7 +47,7 @@
       <span></span><span></span><span></span><span></span>
     </div>
   </button>
-  <audio id="bgm-audio" src="audio/mid-autumn-love.mp3" preload="auto" loop></audio>
+  <audio id="bgm-audio" src="audio/Khúc%20Hát%20Mừng%20Sinh%20Nhật.mp3" preload="auto" loop></audio>
 
   <!-- Main Container -->
   <main class="app-container">
@@ -61,20 +55,20 @@
     <!-- STAGE 1: Greeting Wishes Stage -->
     <section id="greeting-stage" class="stage-section active">
       <div class="glass-card greeting-card">
-        <div class="card-badge">🌕 Trung Thu Yêu Thương 🏮</div>
+        <div class="card-badge">🎂 Chúc Mừng Sinh Nhật 🎉</div>
         <h1 id="recipient-title" class="recipient-title">Thu Huyền</h1>
         
         <div class="divider-line">
           <span class="star-icon">✦</span>
-          <span class="lantern-icon">🏮</span>
+          <span class="balloon-icon">🎈</span>
           <span class="star-icon">✦</span>
         </div>
 
         <div id="greeting-text" class="greeting-content typewriter-text"></div>
 
         <div class="card-footer">
-          <div class="heart-pulse">❤️</div>
-          <p class="sub-hint">Mùa trăng trọn vẹn dành riêng cho em</p>
+          <div class="party-pulse">🎉</div>
+          <p class="sub-hint">Chúc bạn tuổi mới thật vui và nhiều điều may mắn!</p>
         </div>
       </div>
     </section>
@@ -83,27 +77,27 @@
     <section id="gallery-stage" class="stage-section">
       <!-- Floating Stream Banner -->
       <div class="stream-banner">
-        <span class="banner-tag">🏮 Đèn Trời Kỷ Niệm Thắp Sáng Mùa Trăng 🌕</span>
+        <span class="banner-tag">🎉 Những Khoảnh Khắc Sinh Nhật 🎂</span>
       </div>
 
-      <!-- Container chứa các bức ảnh bay lên như lồng đèn -->
+      <!-- Birthday photo stream -->
       <div id="floating-photos-container" class="floating-photos-container"></div>
 
       <!-- Navigation / Touch guidance -->
       <div class="gallery-hint floating-hint">
-        <span>✨ Chạm vào chiếc đèn trời bất kỳ để xem cận cảnh ✨</span>
+        <span>✨ Chạm vào ảnh để xem kỷ niệm ✨</span>
       </div>
     </section>
 
   </main>
 
-  <!-- Khung modal xem ảnh phóng to khi chạm vào đèn trời đang bay (đặt ngoài main để z-index tối đa) -->
+  <!-- Photo lightbox -->
   <div id="photo-modal" class="photo-modal" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
     <div id="photo-card" class="polaroid-card modal-card">
       <button id="close-modal-btn" class="close-modal-btn" aria-label="Đóng">✕</button>
       <div class="photo-inner">
         <div class="photo-img-box">
-          <img id="current-photo" src="images/sample1.jpg" alt="Ảnh kỷ niệm Trung Thu" class="ken-burns">
+          <img id="current-photo" src="images/sample1.jpg" alt="Ảnh kỷ niệm sinh nhật Thu Huyền" class="ken-burns">
         </div>
         <div class="photo-caption-box">
           <p id="photo-caption" class="photo-caption"></p>
@@ -113,7 +107,7 @@
     </div>
   </div>
 
-  <!-- Application Logic (thêm ?v=4 để ép trình duyệt tải mới) -->
-  <script src="script.js?v=4"></script>
+  <!-- Application Logic -->
+  <script src="script.js?v=6"></script>
 </body>
 </html>
