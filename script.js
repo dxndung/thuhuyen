@@ -10,10 +10,10 @@
 // ==========================================
 const CONFIG = {
   // Tên hiển thị người yêu
-  recipientName: "Bé Yêu Của Anh 💕",
+  recipientName: "Chúc mừng sinh nhật",
 
   // Lời chúc mở đầu (hỗ trợ xuống dòng bằng \n)
-  openingGreeting: "Chúc em một mùa Tết Trung Thu thật ấm áp, ngọt ngào và tràn ngập niềm vui! 🌕✨\n\nCảm ơn em vì đã đến bên anh, làm cho cuộc sống này trở nên lung linh và dịu êm như ánh trăng rằm.\n\nTrăng ngoài kia có lúc tròn lúc khuyết, nhưng yêu thương anh dành cho em thì luôn tròn đầy mãi mãi! 💖🏮",
+  openingGreeting: "Happy birthday em nhé! 🌕✨\n\nTuổi mới chúc em lúc nào cũng rạng rỡ, công việc thuận lợi và gặp thật nhiều may mắn. 🎉 💖🏮",
 
   // Danh sách ảnh kỷ niệm & lời nhắn tương ứng (chạy liên tục thành vòng lặp)
   photos: [
